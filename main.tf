@@ -47,7 +47,7 @@ resource "aws_iam_role" "github_actions_ecr_role" {
         },
         "StringLike" = {
           # SEGURIDAD CRÍTICA: Limita al repo y rama (o usa :* para cualquier rama del repo)
-          "token.actions.githubusercontent.com:sub" = "repo:TU_USUARIO_GITHUB/TU_REPO:*"
+          "token.actions.githubusercontent.com:sub" = "repo:martinsepu/aws-secure-container-delivery:*"
         }
       }
     }]
